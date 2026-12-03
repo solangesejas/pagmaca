@@ -1,0 +1,150 @@
+/* Importamos una letra de Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+
+/* Diseño general de la página */
+body {
+    background-color: #fff1f4; /* Color de fondo */
+    font-family: 'Poppins', sans-serif; /* Tipo de letra */
+    color: #59434a; /* Color del texto */
+    text-align: center; /* Centra los textos */
+    margin: 0; /* Elimina el margen exterior */
+}
+
+
+/* Parte superior de la página */
+header {
+    background-color: #e9a5b8;
+    color: white;
+    padding: 25px; /* Espacio interior */
+}
+
+
+/* Título principal */
+header h1 {
+    font-size: 30px;
+}
+
+
+/* Menú de navegación */
+nav {
+    background-color: #f8dce4;
+    padding: 15px;
+    display: flex; /* Organiza los enlaces en fila */
+    justify-content: center; /* Centra los enlaces */
+    gap: 25px; /* Espacio entre los enlaces */
+}
+
+
+/* Enlaces del menú */
+nav a {
+    color: #98566b;
+    text-decoration: none; /* Quita el subrayado */
+    font-weight: bold;
+    transition: 0.3s; /* Suaviza los cambios */
+}
+
+
+/* Efecto al pasar el mouse */
+nav a:hover {
+    color: #d66b85;
+}
+
+
+/* Contenido principal */
+main {
+    background-color: #ffffff;
+    width: 80%;
+    margin: 30px auto; /* Centra el contenido */
+    padding: 25px;
+    border-radius: 18px; /* Redondea las esquinas */
+    box-shadow: 0 3px 10px #e8c6cf; /* Agrega una sombra */
+}
+
+
+/* Tarjetas de contenido */
+article {
+    background-color: #fffafa;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+
+/* Títulos secundarios */
+h2 {
+    color: #c77991;
+}
+
+h3 {
+    color: #98566b;
+}
+
+
+/* Párrafos */
+p {
+    font-size: 16px;
+    line-height: 1.7; /* Espacio entre líneas */
+}
+
+
+/* Listas */
+ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+}
+
+
+/* Fotografías */
+img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover; /* Evita deformar la imagen */
+    border-radius: 18px;
+    border: 5px solid #f8dce4;
+    margin: 15px;
+    box-shadow: 0 3px 8px #e8c6cf;
+}
+
+
+/* Apartado lateral */
+aside {
+    background-color: #fff1f4;
+    padding: 15px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+
+/* Parte inferior de la página */
+footer {
+    background-color: #e9a5b8;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+
+/* Adaptación para celulares */
+@media (max-width: 600px) {
+
+    main {
+        width: 85%; /* Ocupa más espacio en celulares */
+        padding: 12px;
+    }
+
+    nav {
+        gap: 15px; /* Reduce el espacio del menú */
+    }
+
+    img {
+        width: 200px;
+        height: 200px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+}
